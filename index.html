@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Shipment Email Generator</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+
+<div class="container">
+
+    <div class="left">
+
+        <h2>Shipment Email Generator</h2>
+
+        <label>Template</label>
+
+      <select id="template">
+    <option value="shipment">Shipment Notification</option>
+    <option value="pod">Proof of Delivery</option>
+    <option value="order">Order Confirmation</option>
+      </select>
+
+        <input type="text" id="school" placeholder="School Name">
+
+        <input type="text" id="customer" placeholder="Customer Name">
+
+        <input type="text" id="order" placeholder="Order Number">
+
+        <input type="text" id="tracking" placeholder="Tracking Number">
+
+        <input type="email" id="email" placeholder="Recipient Email">
+
+        <button onclick="generateEmail()">Generate Email</button>
+        <button type="button" class="clear-btn" onclick="clearForm()"> Refresh</button>
+
+
+                             
+                                           
+
+    </div>
+
+  
+
+    <div class="right">
+
+        <h3>Subject</h3>
+
+        <textarea id="subject"></textarea>
+
+        <button onclick="copySubject()">Copy</button>
+
+        <h3>Email Body</h3>
+
+        <textarea id="body"></textarea>
+
+        <button onclick="copyBody()">Copy</button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
